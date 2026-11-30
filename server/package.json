@@ -1,0 +1,28 @@
+{
+  "name": "btl-cki-server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node api/server.js",
+    "server": "node api/server.js",
+    "seed:philosophy": "node api/scripts/seedPhilosophyExams.js",
+    "seed:math": "node api/scripts/seedMathExams.js",
+    "migrate:user-indexes": "node api/scripts/migrateUserIndexes.js",
+    "create:user": "node api/scripts/createUser.js",
+    "owner:key": "node api/scripts/generateOwnerKey.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}
